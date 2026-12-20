@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nurul Syazwani Saifuddin · IT Developer</title>
+<meta name="claude:search" content="A one-page personal portfolio website for a freelance IT developer in the Klang Valley, aimed at clients. It has a hero with a hire button, services, a four-step working process, project case studies, skills, an experience timeline and contact details. Formal futuristic look: obsidian black hero and contact bands with a chrome-to-teal headline, elegant serif titles and cool off-white middle sections, with an automatic dark mode.">
+<meta name="description" content="IT developer in Putrajaya taking freelance website and web system projects in KL, Putrajaya and Selangor.">
+<meta property="og:title" content="Nurul Syazwani Saifuddin · IT Developer">
+<meta property="og:description" content="Websites and web systems for businesses in KL, Putrajaya and Selangor. Available for freelance projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f3f4f1,#0b0c0f);--soft:light-dark(#e9ebe6,#15171b);--line:light-dark(#d9dcd5,#25282e);
+--ink:light-dark(#0b0c0f,#eceee9);--mute:light-dark(#55595f,#9ea3aa);
+--acc:light-dark(#0b7f79,#4fe0d2);--acc-ink:#0b0c0f;
+--dk:#0b0c0f;--dk2:#15171b;--dk-line:#262a31;--dk-ink:#eceee9;--dk-mute:#9ea3aa;--dk-acc:#4fe0d2;
+--ok:#4fe0a0;--chrome:linear-gradient(100deg,#f4f6f8 0%,#aab3bd 35%,#4fe0d2 70%,#d9fffa 100%)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.05;margin:0}
+h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;letter-spacing:-.01em}
+h1{font-size:clamp(44px,7vw,78px)}
+h2{font-size:clamp(36px,5vw,56px)}
+h3{font:600 20px/1.2 Inter,sans-serif;letter-spacing:-.01em}
+em{font-style:italic}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+section{padding:clamp(64px,10vw,120px) 0}
+.lead{font-size:18px;color:var(--mute);max-width:56ch}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;margin-bottom:48px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.head p{color:var(--mute);max-width:46ch}
+
+/* dark formal bands */
+.dark{--bg:var(--dk);--soft:var(--dk2);--line:var(--dk-line);--ink:var(--dk-ink);--mute:var(--dk-mute);--acc:var(--dk-acc);background:var(--dk);color:var(--dk-ink)}
+.glow{position:relative;isolation:isolate}
+.glow::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+ background:radial-gradient(60% 70% at 85% 30%,rgba(79,224,210,.16),transparent 70%),radial-gradient(40% 50% at 10% 100%,rgba(170,179,189,.10),transparent 70%)}
+.grid-bg::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.5;
+ background-image:linear-gradient(var(--dk-line) 1px,transparent 1px),linear-gradient(90deg,var(--dk-line) 1px,transparent 1px);background-size:64px 64px;
+ mask-image:radial-gradient(70% 80% at 70% 40%,#000,transparent 75%);-webkit-mask-image:radial-gradient(70% 80% at 70% 40%,#000,transparent 75%)}
+.chrome{background:var(--chrome);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--dk) 86%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--dk-line);color:var(--dk-ink)}
+nav .wrap{display:flex;align-items:center;gap:24px;height:66px}
+.logo{font:400 26px "Instrument Serif",serif;text-decoration:none;margin-right:auto}
+.logo b{color:var(--dk-acc);font-weight:400}
+nav .links{display:flex;gap:26px}
+nav .links a{text-decoration:none;color:var(--dk-mute);font-weight:500;font-size:15px}
+nav .links a:hover{color:var(--dk-ink)}
+@media(max-width:760px){nav .links{display:none}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--line);color:var(--ink);transition:transform .15s,border-color .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);border-color:var(--ink)}
+.btn.main{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.btn.main:hover{box-shadow:0 10px 30px -8px color-mix(in srgb,var(--acc) 70%,transparent)}
+:root:not(.x) section:not(.dark) .btn.main{color:light-dark(#fff,#0b0c0f)}
+.btn.sm{min-height:44px;padding:0 18px;font-size:15px}
+a:focus-visible,.btn:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+
+/* hero */
+.hero{padding:clamp(52px,9vw,104px) 0 clamp(60px,9vw,108px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,72px);align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;padding:6px 14px;border:1px solid var(--line);border-radius:999px;margin-bottom:28px;background:color-mix(in srgb,var(--dk2) 70%,transparent)}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(79,224,160,.2)}
+.hero .lead{margin:24px 0 34px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.proof{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:44px;padding-top:28px;border-top:1px solid var(--line)}
+.proof b{display:block;font:400 40px/1.1 "Instrument Serif",serif}
+.proof span{font-size:14px;color:var(--mute)}
+
+/* hero picture: glass browser mock */
+.shot{position:relative;aspect-ratio:5/4}
+.win{position:absolute;border-radius:18px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(8px);box-shadow:0 40px 80px -30px rgba(79,224,210,.35),inset 0 1px 0 rgba(255,255,255,.08);overflow:hidden}
+.win.a{inset:0 9% 14% 0}
+.win.b{width:46%;right:0;bottom:0;height:52%;background:rgba(11,12,15,.92)}
+.bar{display:flex;gap:6px;align-items:center;padding:12px 14px;border-bottom:1px solid rgba(255,255,255,.08)}
+.bar i{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.18)}
+.bar u{flex:1;margin-left:10px;height:18px;border-radius:6px;background:rgba(255,255,255,.06);text-decoration:none}
+.page{padding:7% 8%;display:grid;gap:10px}
+.blk{border-radius:6px;background:rgba(255,255,255,.08)}
+.page .hd{height:16px;width:55%;background:var(--chrome)}
+.page .sub{height:8px;width:75%}
+.page .pill{height:22px;width:32%;border-radius:999px;background:var(--dk-acc);margin:6px 0 10px}
+.page .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.page .cards div{aspect-ratio:1/1.1;border-radius:10px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.07);position:relative}
+.page .cards div::after{content:"";position:absolute;left:12%;right:30%;bottom:14%;height:7px;border-radius:4px;background:rgba(255,255,255,.14)}
+.page .cards div:nth-child(2){background:rgba(79,224,210,.16);border-color:rgba(79,224,210,.35)}
+.code{padding:16px 18px;font:12.5px/1.75 ui-monospace,Menlo,monospace;color:#c9cfd6}
+.code .k{color:#4fe0d2}.code .s{color:#e7d9a8}.code .c{color:#6b7179}
+@media(max-width:480px){.code{font-size:10.5px;padding:12px}}
+
+/* services */
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.svc{padding:32px;border-radius:22px;background:var(--bg);border:1px solid var(--line);transition:border-color .2s,transform .2s}
+.svc:hover{border-color:var(--acc);transform:translateY(-3px)}
+.svc svg{width:46px;height:46px;padding:11px;border-radius:12px;margin-bottom:24px;color:var(--dk-acc);background:var(--dk)}
+.svc p{color:var(--mute);margin:10px 0 18px}
+.svc ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:15px}
+.svc li::before{content:"—";color:var(--acc);font-weight:700;margin-right:10px}
+
+/* process */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px;counter-reset:st}
+.steps li{position:relative;padding:28px 26px;border-radius:22px;background:var(--dk);color:var(--dk-ink);counter-increment:st}
+.steps li::before{content:counter(st);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid var(--dk-acc);color:var(--dk-acc);font:400 22px "Instrument Serif",serif;margin-bottom:22px}
+.steps h3{margin-bottom:8px}
+.steps p{color:var(--dk-mute);font-size:15px}
+[hidden]{display:none!important}
+
+/* projects */
+.proj{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding:40px 0;border-top:1px solid var(--line)}
+.proj:first-child{border-top:0;padding-top:0}
+.proj:nth-child(even) .thumb{order:2}
+@media(max-width:820px){.proj{grid-template-columns:minmax(0,1fr)}.proj:nth-child(even) .thumb{order:0}}
+.thumb{aspect-ratio:16/10;border-radius:20px;padding:7% 8% 0;display:flex;align-items:end;overflow:hidden;background:var(--dk);position:relative;isolation:isolate}
+.thumb::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(70% 80% at 50% 110%,var(--tint),transparent 70%);opacity:.55}
+.thumb .mini{width:100%;height:92%;border-radius:12px 12px 0 0;background:#f3f4f1;box-shadow:0 20px 40px -18px rgba(0,0,0,.6);padding:6%;display:grid;grid-template-rows:auto auto 1fr;gap:8px}
+.mini .t{height:12px;width:50%;border-radius:4px;background:#0b0c0f}
+.mini .s{height:7px;width:70%;border-radius:4px;background:#d9dcd5}
+.mini .body{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:8px;margin-top:6px}
+.mini .body div{border-radius:8px;background:color-mix(in srgb,var(--tint) 45%,#e9ebe6)}
+.proj h3{font:400 34px/1.1 "Instrument Serif",serif}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}
+.tags span{font-size:13px;font-weight:500;padding:4px 12px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
+.case{display:grid;gap:12px;margin-bottom:24px}
+.case div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:12px}
+.case b{font-size:14px;color:var(--mute);font-weight:500}
+.case .res{color:var(--acc);font-weight:600}
+.proj .cta a{font-size:15px}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+
+/* skills */
+.skills{background:var(--soft)}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:20px}
+.sk>div{background:var(--bg);border-radius:20px;padding:26px;border:1px solid var(--line)}
+.sk h3{font-size:17px;margin-bottom:14px}
+.sk p{display:flex;flex-wrap:wrap;gap:8px}
+.sk p span{font-size:14px;padding:5px 12px;border-radius:8px;background:var(--soft)}
+
+/* timeline */
+.tl{display:grid;gap:0;max-width:860px}
+.tl>div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:24px;padding:28px 0;border-top:1px solid var(--line)}
+.tl>div:first-child{border-top:0;padding-top:0}
+.tl time{color:var(--acc);font-size:15px;font-weight:500;padding-top:2px}
+.tl p{color:var(--mute);margin-top:6px}
+@media(max-width:560px){.tl>div{grid-template-columns:minmax(0,1fr);gap:4px}}
+
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:end}
+@media(max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+.contact h2{font-size:clamp(44px,6vw,76px)}
+.contact .lead{margin-top:20px}
+.mail{font:400 clamp(26px,3vw,36px) "Instrument Serif",serif;overflow-wrap:anywhere;text-decoration-color:var(--acc);text-underline-offset:6px}
+.ways{display:grid;gap:18px}
+.ways .row{display:flex;flex-wrap:wrap;gap:12px}
+footer{padding:28px 0;font-size:14px;border-top:1px solid var(--dk-line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:var(--dk-mute)}
+
+/* reveal on scroll */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.btn,.svc{transition:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">syazwani<b>.</b></a>
+    <div class="links">
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#work" id="nav-work">Work</a>
+      <a href="#skills" id="nav-skills">Skills</a>
+      <a href="#experience">Experience</a>
+    </div>
+    <a class="btn main sm" href="#contact">Hire me</a>
+  </div>
+</nav>
+
+<header class="hero dark glow grid-bg" id="top">
+  <div class="wrap">
+    <div>
+      <div class="status"><i></i>Available for freelance projects · KL, Putrajaya &amp; Selangor</div>
+      <h1>I build fast, clean websites that <em class="chrome">bring in customers.</em></h1>
+      <p class="lead">Hi, I'm Syazwani, an IT developer working full-time at a company in Putrajaya. I'm now taking on freelance projects: websites and simple web systems for businesses in the Klang Valley.</p>
+      <div class="cta">
+        <a class="btn main" href="#contact">Start a project →</a>
+        <a class="btn" href="#services">See services</a>
+      </div>
+    </div>
+    <div class="shot" aria-hidden="true">
+      <div class="win a">
+        <div class="bar"><i></i><i></i><i></i><u></u></div>
+        <div class="page">
+          <div class="blk hd"></div>
+          <div class="blk sub"></div>
+          <div class="blk pill"></div>
+          <div class="cards"><div></div><div></div><div></div></div>
+        </div>
+      </div>
+      <div class="win b">
+        <div class="code"><span class="c">// launch.js</span><br><span class="k">const</span> site = <span class="k">await</span> build({<br>&nbsp;&nbsp;design: <span class="s">"clean"</span>,<br>&nbsp;&nbsp;speed: <span class="s">"fast"</span>,<br>&nbsp;&nbsp;mobile: <span class="k">true</span><br>});<br>site.<span class="k">deploy</span>();</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>What I can do for you</h2>
+      <p>From a one-page landing site to a full web app: designed, built and launched, with clear updates the whole way.</p>
+    </div>
+    <div class="grid3" id="svc"></div>
+  </div>
+</section>
+
+<section id="process" style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>How we'll work together</h2>
+      <p>A simple, clear process, so you always know what happens next and what it costs.</p>
+    </div>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</section>
+
+<section id="work" style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Selected work</h2>
+      <p>A few projects, each with the problem, what I built and what changed afterwards.</p>
+    </div>
+    <div id="projects"></div>
+      </div>
+</section>
+
+<section class="skills" id="skills">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Skills &amp; tools</h2>
+      <p>The tools I use every day in my full-time work as an IT developer.</p>
+    </div>
+    <div class="sk" id="sk"></div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="head rv"><h2>Experience &amp; education</h2></div>
+    <div class="tl" id="tl"></div>
+  </div>
+</section>
+
+<!--
+  TESTIMONIALS: add this section once you have real quotes from clients or colleagues.
+  <section id="testimonials"><div class="wrap">
+    <div class="head"><h2>What clients say</h2></div>
+    <div class="grid3">
+      <div class="svc"><p>"Real quote here."</p><b>Client name</b> · Business</div>
+    </div>
+  </div></section>
+-->
+
+<section class="contact dark glow" id="contact">
+  <div class="wrap">
+    <div class="rv">
+      <h2>Have a project in mind?</h2>
+      <p class="lead">Tell me what you need and your timeline, and I'll get back to you with a clear plan and quote. Based in Putrajaya, meeting clients across KL and Selangor.</p>
+    </div>
+    <div class="ways rv">
+      <a class="mail" href="mailto:syazwanisaifuddin.work@gmail.com">syazwanisaifuddin.work@gmail.com</a>
+      <div class="row">
+        <a class="btn main" href="mailto:syazwanisaifuddin.work@gmail.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/nurul-syazwani-saifuddin-4449041a4/">LinkedIn</a>
+      </div>
+      <div class="row">
+        <a class="btn sm" href="https://github.com/syazwanisaifuddin">GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="dark">
+  <div class="wrap">
+    <span>© <span id="yr"></span> Nurul Syazwani Saifuddin</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script>
+{
+  // ====== EDIT YOUR CONTENT HERE ======
+  // Services you offer. Change these to match what you actually want to do.
+  const services = [
+    {icon:'<path d="M3 5h18v14H3zM3 9h18M7 7h.01M10 7h.01"/>', t:'Business websites',
+     d:'A professional, mobile-friendly website that tells customers who you are and how to reach you.',
+     li:['Clean, custom design','WhatsApp & contact links','Works well on phones']},
+    {icon:'<path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/>', t:'Web systems',
+     d:'Simple systems that replace paper forms and spreadsheets: bookings, records, applications.',
+     li:['Forms & data entry','Admin page with login','Reports you can download']},
+    {icon:'<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/>', t:'Updates & fixes',
+     d:'Already have a website or system? I can fix problems, add features and keep it up to date.',
+     li:['Bug fixes','New pages & features','Ongoing maintenance']}
+  ];
+
+  // How a project runs, step by step.
+  const steps = [
+    {t:'Discuss', p:'We talk about your business, what you need and your budget.'},
+    {t:'Plan & quote', p:'You get a written plan with pages, features, price and timeline.'},
+    {t:'Build', p:'I build it and show you progress so you can give feedback early.'},
+    {t:'Launch & support', p:'Your site goes live, and I help with changes after launch.'}
+  ];
+
+  // Your projects. This section stays hidden until you add at least one.
+  // Example:
+  // {name:'Project name', tint:'#4fe0d2', n:3, tags:['HTML','CSS'],
+  //  problem:'...', solution:'...', result:'...', demo:'https://...', code:'https://github.com/...'},
+  const projects = [];
+
+  // Your skills. This section stays hidden until you add at least one group.
+  // Example: {t:'Front-end', s:['HTML','CSS','JavaScript']},
+  const skills = [
+    {t:'Languages', s:['PHP','JavaScript','SQL','HTML/CSS']},
+    {t:'Frameworks', s:['Laravel','Yii2','Bootstrap']},
+    {t:'Databases', s:['Oracle Database (Oracle SQL)','MySQL']},
+    {t:'Tools', s:['Git']}
+  ];
+
+  const timeline = [
+    {y:'Now', t:'IT Developer · Private company (Sdn Bhd), Putrajaya', p:'Full-time role as an IT developer.'},
+    {y:'Now', t:'Freelance IT Developer', p:'Taking on website and web system projects for clients in KL, Putrajaya and Selangor.'}
+  ];
+  // ====== END OF CONTENT ======
+
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+  document.getElementById('svc').innerHTML = services.map(s => `
+    <div class="svc rv">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${s.icon}</svg>
+      <h3>${esc(s.t)}</h3><p>${esc(s.d)}</p>
+      <ul>${s.li.map(l => `<li>${esc(l)}</li>`).join('')}</ul>
+    </div>`).join('');
+
+  document.getElementById('projects').innerHTML = projects.map(p => `
+    <article class="proj rv">
+      <div class="thumb" style="--tint:${p.tint};--n:${p.n}" aria-hidden="true">
+        <div class="mini"><div class="t"></div><div class="s"></div><div class="body">${'<div></div>'.repeat(p.n)}</div></div>
+      </div>
+      <div>
+        <h3>${esc(p.name)}</h3>
+        <div class="tags">${p.tags.map(t => `<span>${esc(t)}</span>`).join('')}</div>
+        <div class="case">
+          <div><b>Problem</b><span>${esc(p.problem)}</span></div>
+          <div><b>Solution</b><span>${esc(p.solution)}</span></div>
+          <div><b>Result</b><span class="res">${esc(p.result)}</span></div>
+        </div>
+        <div class="cta">
+          <a class="btn main sm" href="${esc(p.demo)}">Live demo</a>
+          <a class="btn sm" href="${esc(p.code)}">View code</a>
+        </div>
+      </div>
+    </article>`).join('');
+
+  document.getElementById('steps').innerHTML = steps.map(x => `<li class="rv"><h3>${esc(x.t)}</h3><p>${esc(x.p)}</p></li>`).join('');
+
+  document.getElementById('sk').innerHTML = skills.map(g => `
+    <div class="rv"><h3>${esc(g.t)}</h3><p>${g.s.map(x => `<span>${esc(x)}</span>`).join('')}</p></div>`).join('');
+
+  document.getElementById('tl').innerHTML = timeline.map(e => `
+    <div class="rv"><time>${esc(e.y)}</time><div><h3>${esc(e.t)}</h3><p>${esc(e.p)}${e.link ? ` <a href="${esc(e.link)}">View certificate ↗</a>` : ''}</p></div></div>`).join('');
+
+  for (const [list, sec, nav] of [[projects,'work','nav-work'],[skills,'skills','nav-skills']])
+    if (!list.length) { document.getElementById(sec).hidden = true; document.getElementById(nav).hidden = true; }
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), {threshold: .12}) : null;
+  document.querySelectorAll('.rv').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+}
+</script>
+</body>
+</html>
